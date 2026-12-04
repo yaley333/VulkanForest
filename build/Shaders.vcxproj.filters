@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\foliage.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\foliage_shadow.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\fullscreen.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\grass.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\grass.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\mesh.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\mesh.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\post.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\sky.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\terrain.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\terrain.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\water.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\1bfb7553257948a2fe687d2aca42d3aa\water.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\ea85915560daa055d97cfb6fedabad64\Shaders.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\admin\OneDrive\Desktop\ForestVulkan\build\CMakeFiles\Shaders" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{09BD9B4D-59D9-3BFE-8DBF-7BF181678B5F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

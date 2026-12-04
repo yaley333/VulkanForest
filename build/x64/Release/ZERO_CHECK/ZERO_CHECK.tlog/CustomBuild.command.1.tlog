@@ -1,0 +1,10 @@
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\EA85915560DAA055D97CFB6FEDABAD64\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/admin/OneDrive/Desktop/ForestVulkan -BC:/Users/admin/OneDrive/Desktop/ForestVulkan/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/ForestVulkan.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

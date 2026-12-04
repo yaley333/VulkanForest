@@ -1,0 +1,4 @@
+C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/CMakeFiles/ForestVulkan.dir
+C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/CMakeFiles/Shaders.dir
+C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/CMakeFiles/ZERO_CHECK.dir

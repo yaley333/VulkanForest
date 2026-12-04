@@ -1,0 +1,174 @@
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\FOLIAGE.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/foliage.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/foliage.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\FOLIAGE_SHADOW.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/foliage_shadow.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/foliage_shadow.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\FULLSCREEN.VERT.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/fullscreen.vert -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/fullscreen.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\GRASS.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/grass.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/grass.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\GRASS.VERT.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/grass.vert -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/grass.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\MESH.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/mesh.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/mesh.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\MESH.VERT.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/mesh.vert -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/mesh.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\POST.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/post.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/post.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\SKY.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/sky.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/sky.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\TERRAIN.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/terrain.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/terrain.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\TERRAIN.VERT.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/terrain.vert -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/terrain.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\WATER.FRAG.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/water.frag -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/water.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\1BFB7553257948A2FE687D2ACA42D3AA\WATER.VERT.SPV.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders
+if %errorlevel% neq 0 goto :cmEnd
+C:\VulkanSDK\1.4.357.0\Bin\glslc.exe --target-env=vulkan1.3 -O -I C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders C:/Users/admin/OneDrive/Desktop/ForestVulkan/shaders/water.vert -o C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/shaders/water.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\BUILD\CMAKEFILES\EA85915560DAA055D97CFB6FEDABAD64\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMIN\ONEDRIVE\DESKTOP\FORESTVULKAN\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/admin/OneDrive/Desktop/ForestVulkan -BC:/Users/admin/OneDrive/Desktop/ForestVulkan/build --check-stamp-file C:/Users/admin/OneDrive/Desktop/ForestVulkan/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
